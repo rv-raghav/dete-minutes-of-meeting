@@ -1,0 +1,15 @@
+# Dependencies
+react/node_modules/
+
+# Production builds
+react/dist/
+
+# Local env files
+.env*.local
+
+# System/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
